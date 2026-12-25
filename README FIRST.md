@@ -82,3 +82,9 @@ Shopify Analytics was identified as the primary platform for monitoring relevant
 Fetchly was developed as an academic project rather than a commercially launched business. The original Shopify subscription expired after project completion, and the storefront is no longer publicly hosted.
 
 The screenshots and documentation in this repository serve as a record of the completed project.
+
+## Additional Documentation
+
+For a more detailed breakdown of the project, including the business model, pricing strategy, marketing plan, ecommerce security strategy and analytics framework, see:
+
+[View the Fetchly Final Project Report](documentation/Fetchly-Final-Report.pdf)
