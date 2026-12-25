@@ -85,6 +85,6 @@ The screenshots and documentation in this repository serve as a record of the co
 
 ## Additional Documentation
 
-For a more detailed breakdown of the project, including the business model, pricing strategy, marketing plan, ecommerce security strategy and analytics framework, see:
+For a more detailed breakdown of the project, including the business model, pricing strategy, marketing plan, ecommerce security strategy and analytics framework, please view the:
 
-[View the Fetchly Final Project Report](documentation/Fetchly-Final-Report.pdf)
+The Fetchly-Final-Report.pdf file above
